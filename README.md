@@ -4,6 +4,9 @@
 
 No more group trips ending in a calculator argument over who owes what. Log an expense, pick how it's split — the app does the rest.
 
+**🔗 Live demo: [fairshare-project.netlify.app](https://fairshare-project.netlify.app)**
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-fairshare--project.netlify.app-00C7B7?logo=netlify&logoColor=white)](https://fairshare-project.netlify.app)
 [![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white)](https://react.dev)
 [![Vite](https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white)](https://vite.dev)
 [![TailwindCSS](https://img.shields.io/badge/TailwindCSS-4-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
